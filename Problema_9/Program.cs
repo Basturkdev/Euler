@@ -11,17 +11,37 @@
 // Encuentra el producto abc.
 
 using System;
+using System.Reflection;
 namespace Problema_9
 {
     class Program
     {
-        static void Prototipo(int Numero)
+        static int Producto(int A, int B, int C)
         {
-            
+            return A*B*C;
         }
+        static int ResolucionPitagorica(int A, int B)
+        {
+            double Resultante = Math.Sqrt((Math.Pow(A,2) + Math.Pow(B,2)));
+            return (int)Resultante;
+        }
+        static int BusquedaPitagorica(int Hipotenusa, int CatetoConocido)    //-> Se conoce el valor de  C(la hipotenusa) y un cateto
+        {
+            double Resultado = Math.Sqrt((Math.Pow(CatetoConocido, 2) + Math.Pow(Hipotenusa,2)));
+            return (int)Resultado;
+        }
+        static bool SecuenciaMayor(int X, int Y, int Z)
+        {
+            if (X < Y && Y < Z)
+            {
+                return true;
+            }
+            return false;
+        }
+        static void Resolucion(){}
         static void Main(string[] args)
         {
-            
+            ResolucionPitagorica(3,4);
         }
     }
 }
